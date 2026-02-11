@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+.header {
+    background: #222;
+    padding: 10px 0;
+}
+
+.header nav ul {
+    display: flex;              /* makes horizontal */
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.header nav ul li {
+    display: flex;
+    align-items: center;
+}
+
+.header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.header nav ul li a:hover {
+    color: #00ffcc;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+#search {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Main */
+.main {
+    padding: 30px;
+    min-height: 80vh;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+/* Game */
+button {
+    padding: 10px 20px;
+    background: #222;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #00ffcc;
+    color: #000;
+}
+.controls {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.controls button {
+    width: 60px;
+    height: 60px;
+    font-size: 22px;
+    margin: 5px;
+}
+#loginResult {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+#gameResult {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Snake Game */
+#snakeBoard {
+    margin-top: 20px;
+    border: 2px solid #000;
+    background: #fff;
+}
+
+/* Footer */
+.footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
